@@ -1,0 +1,1 @@
+{"name":"product-image-agent","private":true,"type":"module","scripts":{"dev":"node --env-file-if-exists=.env.local server.mjs","start":"node --env-file-if-exists=.env.local server.mjs"},"engines":{"node":">=22"}}
